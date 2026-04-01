@@ -22,3 +22,5 @@ The script `cannibal_dm.py` does the following:
 - `numpy`
 - `matplotlib`
 
+## Results
+<img width="1425" height="849" alt="image" src="https://github.com/user-attachments/assets/699494cf-601b-45a0-a3c4-b831116695d6" />
